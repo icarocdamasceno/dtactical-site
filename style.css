@@ -29,7 +29,6 @@ body {
   background: var(--primary);
 }
 
-/* Hide default nav anchor skip */
 #inicio { scroll-margin-top: 80px; }
 
 /* Navigation */
@@ -208,6 +207,7 @@ section h2 {
   background: var(--accent-hover);
 }
 
+/* Colors */
 .colors span {
   display: inline-block;
   width: 30px;
